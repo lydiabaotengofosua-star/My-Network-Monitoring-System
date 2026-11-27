@@ -1,2 +1,2 @@
-# My-Network-Monitoring-System
+# Netwatch
 Monitoring networks
